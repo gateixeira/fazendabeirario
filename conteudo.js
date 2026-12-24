@@ -15,7 +15,7 @@ window.FAZENDA = {
 
   // Link do ponto exato da fazenda no Google Maps (botão Compartilhar).
   // Vazio: o botão procura por "Turvinho, Coronel Bicaco".
-  linkDoMapa: '',
+  linkDoMapa: 'https://maps.app.goo.gl/Qg13WDwLRzvGv5Vt7',
 
   // Preço é opcional. Exemplo: mel: 'R$ 40 o quilo'
   precos: {
